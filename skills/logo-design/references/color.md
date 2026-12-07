@@ -105,18 +105,16 @@ Use the colour wheel as a generator, then refine by eye:
   greyscale version: segments should still separate by value.
 - Yellow, light cyan and pale pastels on white fail contrast; give them a dark companion or a dark version.
 
-## 8. Library data (1,400+ real-world logos)
+## 8. Library data (1,656 real-world logos)
 
 The bundled library skews heavily to technology brands, so treat these as *category conventions to be aware of*,
 not recommendations:
 
-- **Colour count** (counting black/white when used): 1 colour ≈ 33 %, 2 colours ≈ 25 %, 3 colours ≈ 17 % —
-  **≈ 75 % of logos use three colours or fewer**. Among standalone icons, **≈ 47 % are a single colour** and
-  **≈ 82 % use three or fewer**.
-- **Gradients** appear in ≈ 19 % of files — a minority, and mostly in digital-native brands.
-- **Dominant single hue** among single-hue marks: blue is by far the most common (≈ 22 % of all logos), then red
-  (≈ 13 %) and black/grey monochrome (≈ 13 %); green, orange, cyan and purple follow at 4–7 % each; yellow and pink
-  are rare (≈ 2 % and ≈ 1 %). ≈ 28 % of logos are multi-hued.
+- **Colour count** includes black and white when present. The three most common counts are one colour 37 %, two colours 24 %, three colours 15 %.
+  **76 % of files use three colours or fewer**. Among standalone icons, **52 % use one colour** and
+  **82 % use three or fewer**.
+- **Gradients** appear in 17 % of files.
+- **Palette groups** are led by multi-hue 26 %, blue 21 %, monochrome 16 %, red 13 %, orange 6 %.
 - **Implication**: in tech, blue is the camouflage colour. A non-blue signature colour is an easy win for
   distinction; if blue is strategically necessary, differentiate by hue shift (ultramarine, teal, periwinkle),
   pairing, or form.

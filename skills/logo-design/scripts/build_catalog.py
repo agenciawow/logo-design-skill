@@ -189,6 +189,12 @@ def main():
             print("  ! could not parse", f, exc, file=sys.stderr)
             continue
         c = classes.get(f, {})
+        if c.get("brand"):
+            rec["brand"] = c["brand"]
+        if c.get("variant"):
+            rec["variant"] = c["variant"]
+            if rec["file"] != rec["brand"] + "-icon.svg":
+                rec["pair"] = None
         for key in ("mark_type", "symbol_type", "subject", "geometry", "techniques", "type_style", "case",
                     "mood", "industry", "exemplary", "note"):
             rec[key] = c.get(key)

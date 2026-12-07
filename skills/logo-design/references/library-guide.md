@@ -1,8 +1,8 @@
 # The Reference Library — Guide & Insights
 
-The skill ships with **1,400+ real-world SVG logos** (≈1,200 brands; 233 brands include both a full lockup and a
-standalone `-icon` symbol), each visually classified by mark type, technique, geometry, subject, typography, mood and
-industry. Use it to learn *how* marks are built and to see what a category already looks like.
+The skill ships with **1,656 real-world SVG files** across 1,361 catalogued brands, including 250 paired
+main logos and icons. Visual labels cover mark type, technique, geometry, subject, typography, mood and industry.
+Use the library to study construction and compare conventions within a sector.
 
 > **The logos are trademarks of their respective owners.** They are included only as study material.
 > Never copy, trace or lightly modify them for a client. If your concept resembles one, change it.
@@ -20,18 +20,15 @@ industry. Use it to learn *how* marks are built and to see what a category alrea
 
 ```
 assets/library/
-  svg/                  1,400+ logo files (brand.svg = full logo, brand-icon.svg = standalone symbol)
+  svg/                  1,656 logo files in one directory
   catalog.json          one record per file: structure + colours + complexity + visual classification
   classifications.json  the visual labels (source of truth for mark_type, techniques, subject, …)
   stats.json            distributions used by svg_audit.py (anchors, colours, types …)
   gallery.html          filterable visual browser for humans — open locally in a browser
 ```
-The collection skews heavily to technology brands (developer tools 21 %, frameworks/libraries 17 %, cloud 7 %,
-databases 6 %, testing/monitoring 6 %…). Keep that bias in mind: its conventions are *tech* conventions.
-Categories such as food & drink, fashion, hospitality, health or public services are barely represented: for those,
-use `--subject`/`--query` to find marks that share a subject or technique (cups, leaves, arches, letter K…), build
-the shelf test from hand-picked files with `preview_sheet.py --refs …`, and rely on your own knowledge of the
-category's conventions.
+The largest categories are developer tools 18 %, frameworks/libraries 15 %, cloud infrastructure 6 %, databases/data 6 %, testing/monitoring 5 %.
+The library also covers automotive, fashion, food and beverage, and restaurants. For sectors with sparse coverage,
+use `--subject` or `--query` to find related forms, then pass hand-picked references to `preview_sheet.py --refs …`.
 
 ## 2. How to use it well
 
@@ -52,35 +49,26 @@ Useful filters: `--type`, `--symbol-type`, `--technique`, `--geometry`, `--indus
 
 ## 3. Data-driven insights
 
-**Mark types (per file)** — abstract 23.5 %, combination 20.6 %, pictorial 20.2 %, letterform 15.2 %, wordmark 9.9 %,
-emblem 3.8 %, mascot 3.8 %, lettermark 3.0 %. (Standalone icon files inflate symbol types.)
-Inside combination marks, the symbol is abstract 43 %, pictorial 33 %, letterform 17 %, mascot 5 %.
+**Mark types per file.** abstract 22 %, combination 21 %, pictorial 19 %, letterform 14 %, wordmark 12 %, emblem 5 %, lettermark 4 %, mascot 4 %.
+Among combination marks with a classified symbol, the breakdown is abstract 42 %, pictorial 33 %, letterform 17 %, mascot 5 %, lettermark 1 %, emblem 1 %.
 
-**Proportions** — 55 % of files are near-square (0.8–1.25 : 1). Of brands with both files, ~9 in 10 lockups are wide
-(> 2.5 : 1) and ~3 in 4 icons are near-square: symbol + horizontal lockup is the standard pair.
+**Proportions.** 55 % of SVGs are near-square (0.8–1.25 : 1). Among paired entries, 87 % of main logos
+are wider than 2.5 : 1, and 76 % of icons are near-square.
 
-**Colour** — median 2 colours; ≈ 75 % use ≤ 3; ≈ 47 % of standalone icons are single-colour. Gradients in ≈ 19 % of
-files. Dominant hue: blue ≈ 22 %, red ≈ 13 %, monochrome ≈ 13 %, multi-hue ≈ 28 %; yellow and pink are rare.
-→ In tech, blue is camouflage; warm or unusual hues are an easy distinction win.
+**Colour.** The median is 2 colours. 76 % use three or fewer, 52 % of standalone icons use one colour, and
+17 % of SVGs use gradients. The most common palette groups are multi-hue 26 %, blue 21 %, monochrome 16 %, red 13 %, orange 6 %.
 
-**Geometry** — circle is the most common base (26 %), then organic (14 %), square (14 %), freeform (13 %),
-triangle (8 %), hexagon (8 %; 10 % among developer/cloud/data brands — a category cliché), rounded square (7 %).
+**Geometry.** The most common tags are circle 23 %, organic 13 %, square 12 %, freeform 11 %, triangle 7 %, hexagon 7 %, rounded-square 6 %.
 
-**Techniques** — containment 32 %, negative space 20 %, monoline 17 %, colour segments 14 %, dimensional shading 10 %,
-geometric construction 9 %, modular repetition 7.5 %, overlap/transparency 7 %, hidden meaning 7 %, isometric 6 %,
-radial symmetry 6 %, letter substitution 3 %.
-→ Containing a symbol in a circle/square is the most common move — useful for app icons, but also generic. Negative
-space and hidden meaning appear in most of the strongest (exemplary) marks.
+**Techniques.** The most common tags are containment 29 %, negative-space 18 %, line-monoline 15 %, gradient 13 %, color-segments 13 %, dimensional-shading 9 %, geometric-construction 8 %, modular-repetition 7 %, hidden-meaning 6 %, overlap-transparency 6 %.
 
-**Typography (541 files containing type)** — geometric sans 49 %, custom/display 19 %, grotesque 13 %, humanist 8 %,
-script 5 %, serif 3 %, slab 1 %, rounded 1 %. Case: lowercase 36 %, uppercase 32 %, title 20 %, mixed 13 %.
-→ Lowercase geometric sans is the tech default; a serif, slab, humanist or truly custom wordmark stands out.
+**Typography.** Among 611 files with a type style recorded, the most common are geometric-sans 44 %, display-custom 21 %, grotesque-sans 16 %, humanist-sans 7 %, script 5 %, serif 4 %.
+Among 599 files with letter case recorded, the breakdown is uppercase 37 %, lowercase 34 %, titlecase 18 %, mixed 12 %.
 
-**Complexity** — square symbols have a median of ~53 anchor points (p75 ≈ 96, p90 ≈ 194). The exemplary marks cluster
-at the low end: great marks are built from few, deliberate points.
+**Complexity.** Near-square SVGs have a median of 57 anchor points, with 109 at the 75th percentile
+and 228 at the 90th.
 
-**Mood labels** most used — technical, friendly, bold, modern, playful. "Friendly" is almost always carried by rounded
-geometry and lowercase; "technical" by monoline, grids, brackets, isometric forms.
+**Mood.** The most common labels are technical, friendly, bold, modern and playful.
 
 ## 4. Curated lessons by technique (with example files)
 
@@ -141,7 +129,7 @@ Every file below is in `assets/library/svg/`. Read them as SVG to study construc
 - `soundcloud.svg` cloud built from sound bars · `tableau.svg` plus-sign cluster echoed in the name · `aws.svg` smile
   arrow under plain type · `arduino.svg` infinity loop holding − and + · `microsoft.svg` four squares.
 
-Get more: `python3 scripts/search_library.py --exemplary --type <type>` (141 files are flagged exemplary).
+Get more: `python3 scripts/search_library.py --exemplary --type <type>` (154 files are flagged exemplary).
 
 ## 5. Catalog schema & extending the library
 
@@ -159,6 +147,10 @@ Each record in `catalog.json`:
 | `type_style`, `case` | typography, when present |
 | `mood`, `industry`, `exemplary`, `note` | tone, sector, teaching flag and why |
 
-To add logos: place SVGs in `assets/library/svg/`, append classification objects with the same keys to
-`classifications.json`, run `python3 scripts/build_catalog.py` (and `--check` to verify coverage). Only add marks you
-have the right to redistribute for reference.
+Place new SVGs directly in `assets/library/svg/` and add one record per filename to `classifications.json`.
+Use a descriptive suffix for distinct editions or lockups. Filenames ending in `-icon.svg` are catalogued as icons
+and paired with the matching base filename when present. Set `brand` to group a named edition under its base brand.
+Set `variant` to `icon` for a standalone symbol whose filename uses another suffix or the base name.
+
+Run `python3 scripts/build_catalog.py` to rebuild the catalog, stats and gallery, then run it with `--check` to verify
+classification coverage. Only add marks you have the right to redistribute for reference.

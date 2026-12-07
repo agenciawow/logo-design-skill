@@ -34,10 +34,8 @@ strengths, costs and failure modes. Library examples can be pulled with
 | Emblem | Type locked inside a badge/seal | Institutions, clubs, craft, heritage, sports | Illegible when small; inflexible |
 | Combination | Symbol + wordmark lockup | Most new brands (symbol can later stand alone) | Two weak halves ≠ one strong mark |
 
-Library data point: of the 233 brands in the bundled library that ship both a full logo and a standalone
-icon, about **9 in 10** full logos are wide horizontal lockups (aspect ratio above 2.5 : 1), while about
-**3 in 4** icons are near-square (0.8–1.25 : 1). Designing the symbol and the lockup as a *pair* from day one
-is the norm, not the exception.
+Among the 250 paired entries in the bundled library, **87 %** of main logos are wider than 2.5 : 1, and
+**76 %** of standalone icons are near-square (0.8–1.25 : 1).
 
 ---
 

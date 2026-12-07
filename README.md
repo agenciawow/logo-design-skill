@@ -11,7 +11,7 @@ production-ready SVG files and brand guidelines.
 - **Principles & process** — discovery and briefs, word mapping, choosing the right mark type, concepting,
   geometric construction, optical corrections (overshoot, bone effect, irradiation…), colour, typography, lockups,
   testing, presentation, delivery, redesigns and identity systems.
-- **A reference library of 1,400+ real-world SVG logos**, each visually classified by mark type, technique,
+- **A reference library of 1,656 real-world SVG logos**, each visually classified by mark type, technique,
   geometry, subject, typography, mood and industry — searchable from the command line and browsable in a local
   gallery. Used to study construction, map category conventions and avoid look-alikes (never to copy).
 - **Dependency-free Python tools** — audit an SVG against logo principles, build concept overview sheets and test
@@ -74,14 +74,16 @@ git clone https://github.com/kaankiziltug/logo-design-skill.git
 | Agent | Personal (all projects) | Per project |
 |---|---|---|
 | Gemini CLI | `~/.gemini/skills/logo-design` (or `~/.agents/skills/`) | `.gemini/skills/logo-design` |
-| Codex CLI | `~/.codex/skills/logo-design` | `.codex/skills/logo-design` |
+| Codex CLI | `~/.agents/skills/logo-design` | `.agents/skills/logo-design` |
 | Cursor, GitHub Copilot, OpenCode, others | see your agent's skills docs | usually a `skills/` folder in the project |
 
 ```bash
 cp -r logo-design-skill/skills/logo-design ~/.gemini/skills/logo-design     # Gemini CLI
-cp -r logo-design-skill/skills/logo-design ~/.codex/skills/logo-design      # Codex CLI
+mkdir -p ~/.agents/skills
+cp -r logo-design-skill/skills/logo-design ~/.agents/skills/                 # Codex CLI
 ```
-Start a new session and ask for a logo; the agent picks the skill up from its description. The skill works best with
+In Codex, open a session in the project where you want the design files. Type `$logo-design` to select the skill
+explicitly, or describe the logo so Codex can select it based on the task. The skill works best with
 a model that can view images, because it renders its own drafts to PNG and checks them before showing you anything.
 The `.claude-plugin/` folder is only used by Claude Code and is ignored elsewhere.
 
@@ -394,8 +396,8 @@ here it shows why Maison Orvelle's wordmark (B) needs a companion mark while the
 
 ![Test sheet](docs/images/test-sheet.png)
 
-The audit turns craft rules into checks. The same run, two files — the recommended lockup and the emblem that was not
-recommended:
+This audit excerpt shows two concepts from the same run. It uses the reference library statistics from
+the time of that run.
 
 ```text
 $ python3 scripts/svg_audit.py a-lockup.svg b-emblem.svg
@@ -455,7 +457,7 @@ skills/logo-design/
 │   └── library-guide.md         # library contents, data insights, curated examples by technique
 ├── scripts/
 │   ├── concept_sheet.py         # one-image concept overview shown at the checkpoint
-│   ├── search_library.py        # query the 1,400+ logo library (filters, --summary, --format paths)
+│   ├── search_library.py        # query the 1,656 logo library (filters, --summary, --format paths)
 │   ├── svg_audit.py             # structure, colours, complexity, near-miss angles, tiny details, centring
 │   ├── preview_sheet.py         # HTML test sheet (sizes, backgrounds, treatments, contexts, shelf test)
 │   ├── presentation_board.py    # client presentation with six industry-specific mockups per concept
@@ -463,14 +465,15 @@ skills/logo-design/
 │   ├── export_variants.py       # black / white / mono / square / favicon / app-icon, PNGs, full web-icon set
 │   └── build_catalog.py         # maintainers: rebuild catalog, stats and gallery
 ├── templates/                   # brand-guidelines template, presentation spec example
-└── assets/library/              # svg/ (1,400+ files), catalog.json, classifications.json, stats.json, gallery.html
+└── assets/library/              # svg/ (1,656 files), catalog.json, classifications.json, stats.json, gallery.html
 ```
 
 ## Library at a glance
 
-1,400+ files · ≈1,200 brands · 233 brands with both a lockup and a standalone icon · mark types: abstract 24 %,
-combination 21 %, pictorial 20 %, letterform 15 %, wordmark 10 %, emblem 4 %, mascot 4 %, lettermark 3 % · median
-2 colours, 75 % use ≤ 3 · gradients in 19 % · 141 flagged as exemplary teaching examples. More in
+1,656 files across 1,361 catalogued brands, with 250 icon and main-logo pairs. Mark types include
+abstract 22 %, combination 21 %, pictorial 19 %, letterform 14 %, wordmark 12 %, emblem 5 %, lettermark 4 %, mascot 4 %.
+The median is 2 colours. 76 % of files use three colours or fewer, 17 % use gradients, and
+154 are flagged as teaching examples. More in
 [`references/library-guide.md`](skills/logo-design/references/library-guide.md).
 
 ## License & trademarks

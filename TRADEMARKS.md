@@ -1,6 +1,6 @@
 # Trademarks notice
 
-The folder `skills/logo-design/assets/library/svg/` contains 1,432 logos of companies, products and open-source
+The folder `skills/logo-design/assets/library/svg/` contains 1,656 logos of companies, products and open-source
 projects. **Every logo is a trademark or registered trademark of its respective owner.**
 
 - They are included **solely as reference material** for studying logo construction, typology and category

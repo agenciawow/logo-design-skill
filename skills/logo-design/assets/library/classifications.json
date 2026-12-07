@@ -38,6 +38,24 @@
   "note": ""
  },
  {
+  "file": "abarth.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Abarth badge",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "active-campaign-icon.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -74,6 +92,66 @@
    "corporate"
   ],
   "industry": "marketing-analytics",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "adidas-originals.svg",
+  "brand": "adidas",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Adidas symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "lowercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "adidas-performance.svg",
+  "brand": "adidas",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Adidas symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "lowercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "adobe-photoshop.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Adobe Photoshop single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "design-creative",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "adobe.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Adobe single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "design-creative",
   "exemplary": false,
   "note": ""
  },
@@ -200,6 +278,36 @@
    "sharp"
   ],
   "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "affinity.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Affinity single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "design-creative",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "airbnb-lockup.svg",
+  "brand": "airbnb",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Airbnb symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "travel-transport",
   "exemplary": false,
   "note": ""
  },
@@ -381,6 +489,67 @@
   "note": ""
  },
  {
+  "file": "alibaba-com-symbol.svg",
+  "variant": "icon",
+  "brand": "alibaba-com",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "stylized profile outline formed from a continuous stroke",
+  "geometry": [],
+  "techniques": [
+   "line-monoline"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ecommerce-retail",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "aliexpress.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "orange shopping bag with a white smile",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ecommerce-retail",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "allianz.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Allianz symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "finance-banking",
+  "exemplary": true,
+  "note": "The three strokes echo a simplified eagle inside a compact circular symbol."
+ },
+ {
+  "file": "alphabet.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Alphabet lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": null,
+  "mood": [],
+  "industry": "os-platform",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "alpinejs-icon.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -465,6 +634,24 @@
   "note": ""
  },
  {
+  "file": "amazon-com.svg",
+  "brand": "amazon",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Amazon symbol with wordmark",
+  "geometry": [],
+  "techniques": [
+   "arrow",
+   "hidden-meaning"
+  ],
+  "type_style": null,
+  "case": "lowercase",
+  "mood": [],
+  "industry": "ecommerce-retail",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "amazon-connect.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -485,6 +672,39 @@
    "technical"
   ],
   "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "amazon-prime.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Amazon Prime symbol with wordmark",
+  "geometry": [],
+  "techniques": [
+   "arrow"
+  ],
+  "type_style": null,
+  "case": "lowercase",
+  "mood": [],
+  "industry": "media-streaming",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "amazon.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Amazon symbol with wordmark",
+  "geometry": [],
+  "techniques": [
+   "arrow",
+   "hidden-meaning"
+  ],
+  "type_style": null,
+  "case": "lowercase",
+  "mood": [],
+  "industry": "ecommerce-retail",
   "exemplary": false,
   "note": ""
  },
@@ -1133,6 +1353,22 @@
   "note": "Letter A assembled from creative tools: layered hidden meaning"
  },
  {
+  "file": "apple-icon.svg",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "bitten apple silhouette",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "apple-pay.svg",
   "mark_type": "combination",
   "symbol_type": "pictorial",
@@ -1517,6 +1753,22 @@
    "energetic"
   ],
   "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "atlanta-united-fc.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Atlanta United Fc badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "sports",
   "exemplary": false,
   "note": ""
  },
@@ -2800,6 +3052,23 @@
   "note": ""
  },
  {
+  "file": "aws-lockup.svg",
+  "brand": "aws",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Aws symbol with wordmark",
+  "geometry": [],
+  "techniques": [
+   "arrow"
+  ],
+  "type_style": null,
+  "case": "lowercase",
+  "mood": [],
+  "industry": "cloud-infrastructure",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "aws-mq.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -3466,6 +3735,20 @@
   "note": ""
  },
  {
+  "file": "balenciaga.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Balenciaga lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "bamboo.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -3599,6 +3882,37 @@
   "note": ""
  },
  {
+  "file": "bayern-munich.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Bayern Munich badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "sports",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "bbc.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Bbc initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "beats.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -3617,6 +3931,21 @@
    "modern"
   ],
   "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "behance-wordmark.svg",
+  "brand": "behance",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Behance lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": null,
+  "mood": [],
+  "industry": "design-creative",
   "exemplary": false,
   "note": ""
  },
@@ -3683,6 +4012,20 @@
   "note": ""
  },
  {
+  "file": "ben-and-jerrys.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Ben And Jerrys badge",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "bigpanda.svg",
   "mark_type": "mascot",
   "symbol_type": null,
@@ -3701,6 +4044,20 @@
    "smart"
   ],
   "industry": "testing-monitoring",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "binance.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Binance symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "payments-fintech",
   "exemplary": false,
   "note": ""
  },
@@ -4012,6 +4369,46 @@
   "industry": "hardware-devices",
   "exemplary": true,
   "note": "Runic initials merged into one glyph: history encoded simply"
+ },
+ {
+  "file": "bmw-color.svg",
+  "brand": "bmw",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Bmw badge",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "containment",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "bmw-monochrome.svg",
+  "brand": "bmw",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Bmw badge",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "containment",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "booqable-icon.svg",
@@ -4747,6 +5144,36 @@
   "note": ""
  },
  {
+  "file": "burger-king.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Burger King badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": true,
+  "note": "The lettering fills the space between two bun shapes and reads as the filling."
+ },
+ {
+  "file": "bvlgari.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Bvlgari lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "c-plusplus.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -4902,6 +5329,20 @@
   "note": ""
  },
  {
+  "file": "calvin-klein.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Calvin Klein lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "campaignmonitor-icon.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -4961,6 +5402,21 @@
    "compact"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "canva.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Canva single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "design-creative",
   "exemplary": false,
   "note": ""
  },
@@ -5099,6 +5555,22 @@
   "note": ""
  },
  {
+  "file": "carrefour.svg",
+  "mark_type": "combination",
+  "symbol_type": "letterform",
+  "subject": "Carrefour symbol with wordmark",
+  "geometry": [],
+  "techniques": [
+   "negative-space"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ecommerce-retail",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "cassandra.svg",
   "mark_type": "combination",
   "symbol_type": "pictorial",
@@ -5118,6 +5590,27 @@
   "industry": "database-data",
   "exemplary": false,
   "note": "Detailed illustration struggles at small sizes"
+ },
+ {
+  "file": "cbs.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "eye with concentric circular forms",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "negative-space",
+   "geometric-construction",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": true,
+  "note": "A few centered curves create an eye that remains legible at small sizes."
  },
  {
   "file": "centos-icon.svg",
@@ -5250,6 +5743,39 @@
   "note": ""
  },
  {
+  "file": "chanel-wordmark.svg",
+  "brand": "chanel",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Chanel lettering",
+  "geometry": [],
+  "techniques": [
+   "ligature"
+  ],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "chanel.svg",
+  "mark_type": "combination",
+  "symbol_type": "lettermark",
+  "subject": "Chanel symbol with wordmark",
+  "geometry": [],
+  "techniques": [
+   "ligature"
+  ],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": true,
+  "note": "Two interlocking Cs retain their legibility as initials while forming a single symmetrical mark."
+ },
+ {
   "file": "chargebee-icon.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -5285,6 +5811,21 @@
    "personal"
   ],
   "industry": "payments-fintech",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "checkmarx.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "checkmark integrated into a round-cornered outline",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "security-identity",
   "exemplary": false,
   "note": ""
  },
@@ -5325,6 +5866,38 @@
    "casual"
   ],
   "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "chevrolet-icon.svg",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "wide angular bowtie",
+  "geometry": [],
+  "techniques": [
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "chevrolet.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "wide angular bowtie",
+  "geometry": [],
+  "techniques": [
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -5483,6 +6056,58 @@
    "calm"
   ],
   "industry": "payments-fintech",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "cisco.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Cisco symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "telecommunications",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "citroen.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "two stacked chevrons in an oval",
+  "geometry": [],
+  "techniques": [
+   "geometric-construction",
+   "line-monoline",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "claude.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "radiating asterisk with uneven rounded arms",
+  "geometry": [
+   "radial"
+  ],
+  "techniques": [
+   "modular-repetition"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ai-ml",
   "exemplary": false,
   "note": ""
  },
@@ -5736,6 +6361,21 @@
   "note": ""
  },
  {
+  "file": "cnn.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Cnn initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "cobalt.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -5755,6 +6395,20 @@
    "vigilant"
   ],
   "industry": "security-identity",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "coca-cola.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Coca Cola lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "script",
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
   "exemplary": false,
   "note": ""
  },
@@ -5865,6 +6519,23 @@
    "energetic"
   ],
   "industry": "testing-monitoring",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "codeberg.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "mountain peak under a round sky",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "developer-tools",
   "exemplary": false,
   "note": ""
  },
@@ -6477,6 +7148,23 @@
   "note": ""
  },
  {
+  "file": "converse-all-star.svg",
+  "brand": "converse",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Converse badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "convox.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -6853,6 +7541,20 @@
   "note": ""
  },
  {
+  "file": "crocs.svg",
+  "mark_type": "combination",
+  "symbol_type": "mascot",
+  "subject": "Crocs symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "cross-browser-testing.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -7026,6 +7728,23 @@
    "quirky"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "cursor.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "faceted triangular prism",
+  "geometry": [],
+  "techniques": [
+   "geometric-construction"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ai-ml",
   "exemplary": false,
   "note": ""
  },
@@ -7405,6 +8124,37 @@
   "note": ""
  },
  {
+  "file": "decathlon.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Decathlon lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "ecommerce-retail",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "deepseek.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "blue whale with an upward-curving tail",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ai-ml",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "delighted-icon.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -7446,6 +8196,20 @@
   "note": ""
  },
  {
+  "file": "dell.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Dell lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "deno.svg",
   "mark_type": "mascot",
   "symbol_type": null,
@@ -7464,6 +8228,20 @@
    "bold"
   ],
   "industry": "programming-language",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "department-of-the-air-force.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Department Of The Air Force badge",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "government-public",
   "exemplary": false,
   "note": ""
  },
@@ -7611,6 +8389,20 @@
   "note": ""
  },
  {
+  "file": "diesel.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Diesel lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "digital-ocean.svg",
   "mark_type": "combination",
   "symbol_type": "abstract",
@@ -7673,6 +8465,20 @@
    "trustworthy"
   ],
   "industry": "payments-fintech",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "dior.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Dior lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -7797,6 +8603,21 @@
    "confident"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "dji.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Dji initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hardware-devices",
   "exemplary": false,
   "note": ""
  },
@@ -7969,6 +8790,40 @@
   "note": ""
  },
  {
+  "file": "dolce-gabbana.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Dolce Gabbana initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "dominos.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "tilted domino with colored halves and pips",
+  "geometry": [],
+  "techniques": [
+   "geometric-construction",
+   "color-segments",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "dotnet.svg",
   "mark_type": "combination",
   "symbol_type": "abstract",
@@ -8108,6 +8963,23 @@
    "playful"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "drizzle-orm.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "four slanted parallel bars",
+  "geometry": [],
+  "techniques": [
+   "modular-repetition"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "developer-tools",
   "exemplary": false,
   "note": ""
  },
@@ -8282,6 +9154,20 @@
    "confident"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "ducati.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Ducati lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -8477,6 +9363,22 @@
   "note": ""
  },
  {
+  "file": "elasticsearch-icon.svg",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "cluster of overlapping rounded color segments",
+  "geometry": [],
+  "techniques": [
+   "color-segments"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "elasticsearch.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -8635,6 +9537,25 @@
   "note": "Tangram pieces tile a perfect square; exemplary geometric construction."
  },
  {
+  "file": "elo-icon.svg",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "broken ring made of three colored arcs",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "geometric-construction",
+   "color-segments"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "payments-fintech",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "elo.svg",
   "mark_type": "emblem",
   "symbol_type": null,
@@ -8759,6 +9680,20 @@
    "technical"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "emporio-armani.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Emporio Armani symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -9047,6 +9982,21 @@
   "note": ""
  },
  {
+  "file": "espn.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Espn initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "eta-lang.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -9178,6 +10128,20 @@
    "focused"
   ],
   "industry": "marketing-analytics",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "etsy.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Etsy lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": null,
+  "mood": [],
+  "industry": "ecommerce-retail",
   "exemplary": false,
   "note": ""
  },
@@ -9368,6 +10332,50 @@
   "note": ""
  },
  {
+  "file": "facebook-blue-badge.svg",
+  "brand": "facebook",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Facebook lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "lowercase",
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "facebook-blue.svg",
+  "brand": "facebook",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Facebook lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "lowercase",
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "facebook-icon.svg",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Facebook single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "facebook.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -9409,6 +10417,22 @@
    "technical"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "fanta.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Fanta badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
   "exemplary": false,
   "note": ""
  },
@@ -9522,6 +10546,23 @@
   "note": ""
  },
  {
+  "file": "fedex-express.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Fedex Express lettering",
+  "geometry": [],
+  "techniques": [
+   "arrow",
+   "hidden-meaning"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "travel-transport",
+  "exemplary": true,
+  "note": "An arrow emerges from the negative space between the E and x."
+ },
+ {
   "file": "fedora.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -9544,6 +10585,37 @@
   "industry": "os-platform",
   "exemplary": true,
   "note": "Letter f, infinity loop and speech bubble fused in one mark."
+ },
+ {
+  "file": "ferrari-scuderia.svg",
+  "brand": "ferrari",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Ferrari badge",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "ferrari.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Ferrari lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "fetch.svg",
@@ -9590,6 +10662,20 @@
   "industry": "design-creative",
   "exemplary": true,
   "note": "Modular circle and half-round units; each color a separate building block."
+ },
+ {
+  "file": "fila.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Fila lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "firebase.svg",
@@ -10051,6 +11137,24 @@
   "note": ""
  },
  {
+  "file": "ford.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Ford badge",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": "script",
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "forestadmin-icon.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -10175,6 +11279,21 @@
    "quirky"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "fox.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Fox initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-entertainment",
   "exemplary": false,
   "note": ""
  },
@@ -10333,6 +11452,21 @@
   "note": ""
  },
  {
+  "file": "freepik.svg",
+  "variant": "icon",
+  "mark_type": "mascot",
+  "symbol_type": null,
+  "subject": "round smiling robot head",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "design-creative",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "frontapp.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -10396,6 +11530,21 @@
    "fluid"
   ],
   "industry": "os-platform",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "fx.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Fx initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-entertainment",
   "exemplary": false,
   "note": ""
  },
@@ -10505,6 +11654,24 @@
   "note": ""
  },
  {
+  "file": "gap.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Gap badge",
+  "geometry": [
+   "square"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "gatsby.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -10545,6 +11712,23 @@
    "playful"
   ],
   "industry": "productivity-collaboration",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "general-electric.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "General Electric initials or abbreviation",
+  "geometry": [],
+  "techniques": [
+   "ligature"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "manufacturing",
   "exemplary": false,
   "note": ""
  },
@@ -10692,6 +11876,26 @@
    "technical",
    "clean"
   ],
+  "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "github-blue.svg",
+  "variant": "icon",
+  "brand": "github",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "Octocat silhouette cut out of a blue disc",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [
+   "negative-space"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
   "industry": "developer-tools",
   "exemplary": false,
   "note": ""
@@ -10867,6 +12071,20 @@
   "industry": "developer-tools",
   "exemplary": false,
   "note": "Very low contrast; weak at small sizes."
+ },
+ {
+  "file": "givenchy.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Givenchy lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "glamorous.svg",
@@ -11145,6 +12363,20 @@
   "industry": "other",
   "exemplary": false,
   "note": "Hand-drawn sketch; poor reproduction, joke branding."
+ },
+ {
+  "file": "goodyear.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Goodyear symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "google-360suite.svg",
@@ -11627,6 +12859,21 @@
   "note": ""
  },
  {
+  "file": "google-my-business.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Google My Business single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "marketing-analytics",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "google-one.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -11778,6 +13025,21 @@
    "friendly"
   ],
   "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "google-serif.svg",
+  "brand": "google",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Google lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": null,
+  "mood": [],
+  "industry": "os-platform",
   "exemplary": false,
   "note": ""
  },
@@ -12080,6 +13342,21 @@
    "modern"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "grindr.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "simplified yellow mask",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "social-communication",
   "exemplary": false,
   "note": ""
  },
@@ -12466,6 +13743,24 @@
   "note": ""
  },
  {
+  "file": "harley-davidson.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Harley Davidson badge",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "hashnode-icon.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -12642,6 +13937,21 @@
   "note": ""
  },
  {
+  "file": "hbo.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Hbo initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "headlessui-icon.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -12704,6 +14014,70 @@
    "vibrant"
   ],
   "industry": "marketing-analytics",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "heineken-beer.svg",
+  "brand": "heineken",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Heineken badge",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "heineken-with-tagline.svg",
+  "brand": "heineken",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Heineken symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "heineken.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Heineken symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "heinz.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Heinz badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": "display-custom",
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
   "exemplary": false,
   "note": ""
  },
@@ -13012,6 +14386,70 @@
   "note": ""
  },
  {
+  "file": "honda-automobiles.svg",
+  "brand": "honda",
+  "mark_type": "combination",
+  "symbol_type": "letterform",
+  "subject": "Honda symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "honda-icon.svg",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Honda single-letter symbol",
+  "geometry": [],
+  "techniques": [
+   "negative-space",
+   "line-monoline"
+  ],
+  "type_style": null,
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "honda-motorcycles.svg",
+  "brand": "honda",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Honda symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": true,
+  "note": "Parallel edges turn the wing feathers into a compact directional silhouette."
+ },
+ {
+  "file": "honda.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Honda lettering",
+  "geometry": [],
+  "techniques": [
+   "negative-space",
+   "line-monoline"
+  ],
+  "type_style": null,
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "hoodie.svg",
   "mark_type": "wordmark",
   "symbol_type": null,
@@ -13133,6 +14571,21 @@
   "note": "Dog profile formed purely by negative space in square."
  },
  {
+  "file": "hp.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Hp initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "html-5.svg",
   "mark_type": "combination",
   "symbol_type": "emblem",
@@ -13216,6 +14669,20 @@
   "note": ""
  },
  {
+  "file": "huawei.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Huawei symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "hubspot.svg",
   "mark_type": "wordmark",
   "symbol_type": null,
@@ -13250,6 +14717,20 @@
    "friendly"
   ],
   "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "hugo-boss.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Hugo Boss lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -13378,6 +14859,21 @@
    "serious"
   ],
   "industry": "education",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "ifood.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "two tilted ovals over a curved smile",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
   "exemplary": false,
   "note": ""
  },
@@ -13700,6 +15196,25 @@
   "note": "Camera reduced to three primitives; strong monoline glyph."
  },
  {
+  "file": "instagram-symbol.svg",
+  "variant": "icon",
+  "brand": "instagram",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "camera outline with a warm gradient",
+  "geometry": [],
+  "techniques": [
+   "containment",
+   "color-segments"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "instagram.svg",
   "mark_type": "wordmark",
   "symbol_type": null,
@@ -13763,6 +15278,22 @@
   "industry": "social-communication",
   "exemplary": true,
   "note": "Plain bars read as a smiling face; simple dual meaning."
+ },
+ {
+  "file": "intercom-symbol.svg",
+  "variant": "icon",
+  "brand": "intercom",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "Intercom abstract mark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "marketing-analytics",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "intercom.svg",
@@ -13996,6 +15527,20 @@
   "note": ""
  },
  {
+  "file": "iveco.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Iveco lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "jade.svg",
   "mark_type": "combination",
   "symbol_type": "pictorial",
@@ -14015,6 +15560,21 @@
    "traditional"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "jaguar-legacy.svg",
+  "brand": "jaguar",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Jaguar lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -14150,6 +15710,20 @@
   "industry": "payments-fintech",
   "exemplary": false,
   "note": ""
+ },
+ {
+  "file": "jeep.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Jeep lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": "The supplied SVG embeds bitmap artwork."
  },
  {
   "file": "jekyll.svg",
@@ -14367,6 +15941,20 @@
   "note": ""
  },
  {
+  "file": "john-deere.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "John Deere badge",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "manufacturing",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "joomla.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -14386,6 +15974,23 @@
    "connected"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "jordan.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "silhouette of a basketball player in midair",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -14798,6 +16403,20 @@
   "note": ""
  },
  {
+  "file": "kappa.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Kappa symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "karma.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -14861,6 +16480,20 @@
    "modern"
   ],
   "industry": "marketing-analytics",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "kelloggs.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Kelloggs lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "script",
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
   "exemplary": false,
   "note": ""
  },
@@ -14952,6 +16585,35 @@
   "note": ""
  },
  {
+  "file": "kfc-legacy.svg",
+  "brand": "kfc",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Kfc lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": "uppercase",
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "kfc.svg",
+  "mark_type": "combination",
+  "symbol_type": "mascot",
+  "subject": "Kfc symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": "uppercase",
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "khan_academy-icon.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -14993,6 +16655,20 @@
    "trustworthy"
   ],
   "industry": "education",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "kia.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Kia lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -15410,6 +17086,20 @@
   "note": ""
  },
  {
+  "file": "kraken-icon.svg",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "rounded arch with three cutouts suggesting tentacles",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "payments-fintech",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "kraken.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -15496,6 +17186,122 @@
    "modern"
   ],
   "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "lacoste-vintage.svg",
+  "brand": "lacoste",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Lacoste symbol with wordmark",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "lacoste.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Lacoste symbol with wordmark",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": true,
+  "note": "The recognizable crocodile silhouette anchors the wordmark even when the fine detail drops out."
+ },
+ {
+  "file": "lamborghini-icon.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Lamborghini badge",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": "script",
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "lamborghini.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Lamborghini lettering",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": "script",
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "land-rover.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Land Rover badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "lando-norris.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Lando Norris initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "sports",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "laravel-icon.svg",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "folded ribbon built from angular outlines",
+  "geometry": [],
+  "techniques": [
+   "line-monoline"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "developer-tools",
   "exemplary": false,
   "note": ""
  },
@@ -15651,6 +17457,20 @@
   "note": ""
  },
  {
+  "file": "lenovo.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Lenovo lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "lowercase",
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "lerna.svg",
   "mark_type": "combination",
   "symbol_type": "pictorial",
@@ -15757,6 +17577,20 @@
    "natural"
   ],
   "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "levis.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Levis badge",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -16138,6 +17972,20 @@
   "note": ""
  },
  {
+  "file": "logitech.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Logitech lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "lowercase",
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "logstash.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -16290,6 +18138,20 @@
   "note": ""
  },
  {
+  "file": "loreal.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Loreal lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "beauty-personal-care",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "losant.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -16309,6 +18171,23 @@
    "technical"
   ],
   "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "louis-vuitton.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Louis Vuitton initials or abbreviation",
+  "geometry": [],
+  "techniques": [
+   "ligature"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -16396,6 +18275,35 @@
    "bold"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "m-and-ms-outlined.svg",
+  "brand": "m-and-ms",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "M And Ms lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "m-and-ms.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "M And Ms lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
   "exemplary": false,
   "note": ""
  },
@@ -16920,6 +18828,51 @@
   "note": ""
  },
  {
+  "file": "marlboro.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Marlboro lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": "uppercase",
+  "mood": [],
+  "industry": "consumer-goods",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "martini.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Martini badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "marvel-wordmark.svg",
+  "brand": "marvel",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Marvel lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "marvel.svg",
   "mark_type": "wordmark",
   "symbol_type": null,
@@ -16959,6 +18912,20 @@
   "industry": "payments-fintech",
   "exemplary": true,
   "note": "Two overlapping circles: iconic, reducible, color-driven identity."
+ },
+ {
+  "file": "masterchef.svg",
+  "mark_type": "combination",
+  "symbol_type": "letterform",
+  "subject": "Masterchef symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "mastodon-icon.svg",
@@ -17176,6 +19143,56 @@
   "note": ""
  },
  {
+  "file": "mcdonalds-black.svg",
+  "variant": "icon",
+  "brand": "mcdonalds",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Mcdonalds single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "mcdonalds-red-badge.svg",
+  "variant": "icon",
+  "brand": "mcdonalds",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Mcdonalds single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "mcdonalds.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Mcdonalds single-letter symbol",
+  "geometry": [],
+  "techniques": [
+   "negative-space",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "mdn.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -17217,6 +19234,25 @@
    "playful"
   ],
   "industry": "programming-language",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "media-markt.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "red spiral of curved blades",
+  "geometry": [
+   "radial"
+  ],
+  "techniques": [
+   "radial-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ecommerce-retail",
   "exemplary": false,
   "note": ""
  },
@@ -17353,6 +19389,20 @@
   "note": ""
  },
  {
+  "file": "mercadolibre.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Mercadolibre symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ecommerce-retail",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "mercurial.svg",
   "mark_type": "combination",
   "symbol_type": "pictorial",
@@ -17397,6 +19447,25 @@
   "industry": "cloud-infrastructure",
   "exemplary": true,
   "note": "M assembled from repeated triangles; modular construction lesson."
+ },
+ {
+  "file": "meta.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "continuous infinity loop",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "infinity-loop"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": true,
+  "note": "One continuous loop shifts from a wide infinity symbol to an M-like silhouette."
  },
  {
   "file": "metabase.svg",
@@ -17510,6 +19579,36 @@
   "note": ""
  },
  {
+  "file": "michelin.svg",
+  "variant": "icon",
+  "mark_type": "mascot",
+  "symbol_type": null,
+  "subject": "waving figure built from stacked tires",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "mickey-mouse.svg",
+  "variant": "icon",
+  "mark_type": "mascot",
+  "symbol_type": null,
+  "subject": "full-body cartoon mouse",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "microcosm.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -17572,6 +19671,40 @@
    "modern"
   ],
   "industry": "os-platform",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "microsoft-icon.svg",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "four colored square tiles",
+  "geometry": [
+   "square"
+  ],
+  "techniques": [
+   "modular-repetition",
+   "color-segments"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "os-platform",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "microsoft-office.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "open angular frame",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "productivity-collaboration",
   "exemplary": false,
   "note": ""
  },
@@ -17822,6 +19955,44 @@
   "note": ""
  },
  {
+  "file": "mitsubishi-icon.svg",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "three red diamonds meeting at a central point",
+  "geometry": [
+   "triangle"
+  ],
+  "techniques": [
+   "modular-repetition",
+   "geometric-construction"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "mitsubishi.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "three red diamonds meeting at a central point",
+  "geometry": [
+   "triangle"
+  ],
+  "techniques": [
+   "modular-repetition",
+   "geometric-construction"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "mixmax.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -17878,6 +20049,20 @@
    "friendly"
   ],
   "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "mobil.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Mobil lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": null,
+  "mood": [],
+  "industry": "energy",
   "exemplary": false,
   "note": ""
  },
@@ -18143,6 +20328,23 @@
   "note": ""
  },
  {
+  "file": "mondelez-international.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Mondelez International single-letter symbol",
+  "geometry": [],
+  "techniques": [
+   "negative-space"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "monero.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -18292,6 +20494,21 @@
    "modern"
   ],
   "industry": "cloud-infrastructure",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "motorola-new.svg",
+  "brand": "motorola",
+  "mark_type": "combination",
+  "symbol_type": "letterform",
+  "subject": "Motorola symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hardware-devices",
   "exemplary": false,
   "note": ""
  },
@@ -18492,6 +20709,38 @@
   "note": ""
  },
  {
+  "file": "nasa-worm.svg",
+  "variant": "icon",
+  "brand": "nasa",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Nasa initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "government-public",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "nasa.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Nasa badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "government-public",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "nativescript.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -18645,6 +20894,20 @@
   "note": ""
  },
  {
+  "file": "nestle.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Nestle lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "netbeans.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -18668,6 +20931,36 @@
   "note": ""
  },
  {
+  "file": "netflix-curved.svg",
+  "brand": "netflix",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Netflix lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-streaming",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "netflix-flat.svg",
+  "brand": "netflix",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Netflix lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-streaming",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "netflix-icon.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -18687,6 +20980,22 @@
    "bold"
   ],
   "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "netflix-letterform.svg",
+  "variant": "icon",
+  "brand": "netflix",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Netflix single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-streaming",
   "exemplary": false,
   "note": ""
  },
@@ -18726,6 +21035,20 @@
    "connected"
   ],
   "industry": "hosting-cdn",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "new-balance.svg",
+  "mark_type": "combination",
+  "symbol_type": "lettermark",
+  "subject": "New Balance symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -18838,6 +21161,23 @@
   "note": ""
  },
  {
+  "file": "nike.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "sweeping tapered swoosh",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": true,
+  "note": "A single asymmetric contour uses taper and curvature to suggest motion."
+ },
+ {
   "file": "nim-lang.svg",
   "mark_type": "combination",
   "symbol_type": "pictorial",
@@ -18853,6 +21193,56 @@
    "playful"
   ],
   "industry": "programming-language",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "nissan-metallic.svg",
+  "brand": "nissan",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Nissan badge",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "nissan-red.svg",
+  "brand": "nissan",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Nissan badge",
+  "geometry": [],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "nissan.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Nissan lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -19051,6 +21441,20 @@
   "note": ""
  },
  {
+  "file": "nokia.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Nokia lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "telecommunications",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "nomad.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -19070,6 +21474,36 @@
    "technical"
   ],
   "industry": "cloud-infrastructure",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "nos.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Nos initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "telecommunications",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "notion.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Notion single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "productivity-collaboration",
   "exemplary": false,
   "note": ""
  },
@@ -19222,6 +21656,38 @@
    "modern"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "nvidia-icon.svg",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "spiral eye in a square field",
+  "geometry": [],
+  "techniques": [
+   "negative-space"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "nvidia.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "spiral eye in a square field",
+  "geometry": [],
+  "techniques": [
+   "negative-space"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hardware-devices",
   "exemplary": false,
   "note": ""
  },
@@ -19867,6 +22333,36 @@
   "note": ""
  },
  {
+  "file": "oracle-black.svg",
+  "brand": "oracle",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Oracle lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "oracle-red.svg",
+  "brand": "oracle",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Oracle lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "oracle.svg",
   "mark_type": "wordmark",
   "symbol_type": null,
@@ -19897,6 +22393,20 @@
    "plain"
   ],
   "industry": "education",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "oreo.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Oreo lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": null,
+  "mood": [],
+  "industry": "food-beverage",
   "exemplary": false,
   "note": ""
  },
@@ -20117,6 +22627,20 @@
    "friendly"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "panini.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Panini symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
   "exemplary": false,
   "note": ""
  },
@@ -20400,6 +22924,22 @@
   "note": ""
  },
  {
+  "file": "pepsico.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Pepsico symbol with wordmark",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "food-beverage",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "percona.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -20521,6 +23061,40 @@
    "sharp"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "philips-shield.svg",
+  "brand": "philips",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Philips badge",
+  "geometry": [
+   "circle",
+   "shield"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "philips.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Philips lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "hardware-devices",
   "exemplary": false,
   "note": ""
  },
@@ -20652,6 +23226,23 @@
   "note": ""
  },
  {
+  "file": "pinterest-icon.svg",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Pinterest single-letter symbol",
+  "geometry": [],
+  "techniques": [
+   "negative-space",
+   "line-monoline"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "pinterest.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -20705,6 +23296,20 @@
    "friendly"
   ],
   "industry": "productivity-collaboration",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "pirelli.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Pirelli lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -20884,6 +23489,21 @@
   "note": ""
  },
  {
+  "file": "playboy.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "rabbit profile with a bow tie",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "playwright.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -20993,6 +23613,39 @@
    "modern"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "porsche-wordmark.svg",
+  "brand": "porsche",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Porsche lettering",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "porsche.svg",
+  "mark_type": "combination",
+  "symbol_type": "emblem",
+  "subject": "Porsche symbol with wordmark",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -21127,6 +23780,20 @@
    "modern"
   ],
   "industry": "database-data",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "prada.svg",
+  "mark_type": "combination",
+  "symbol_type": "emblem",
+  "subject": "Prada symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -21373,6 +24040,21 @@
   "industry": "developer-tools",
   "exemplary": true,
   "note": "P drawn in one continuous stroke, very economical"
+ },
+ {
+  "file": "procter-and-gamble.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Procter And Gamble initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "consumer-goods",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "productboard-icon.svg",
@@ -21649,6 +24331,22 @@
   "note": ""
  },
  {
+  "file": "puma.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Puma symbol with wordmark",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "pumpkindb.svg",
   "mark_type": "mascot",
   "symbol_type": null,
@@ -21879,6 +24577,20 @@
    "modern"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "pwc.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Pwc symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "professional-services",
   "exemplary": false,
   "note": ""
  },
@@ -22247,6 +24959,20 @@
   "note": ""
  },
  {
+  "file": "ralph-lauren.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Ralph Lauren symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "ramda.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -22392,6 +25118,20 @@
    "bold"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "ray-ban.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Ray Ban lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "script",
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -23261,6 +26001,20 @@
   "note": ""
  },
  {
+  "file": "rolex.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Rolex symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": true,
+  "note": "A small crown above the wordmark works as an independent silhouette."
+ },
+ {
   "file": "rollbar-icon.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -23592,6 +26346,22 @@
   "note": ""
  },
  {
+  "file": "safari-icon.svg",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "compass dial with a red and white needle",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "os-platform",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "safari.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -23697,6 +26467,21 @@
   "note": ""
  },
  {
+  "file": "samsung-black.svg",
+  "brand": "samsung",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Samsung lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "hardware-devices",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "samsung.svg",
   "mark_type": "wordmark",
   "symbol_type": null,
@@ -23729,6 +26514,35 @@
    "modern"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "santander.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Santander symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "finance-banking",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "sap.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Sap initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "enterprise-software",
   "exemplary": false,
   "note": ""
  },
@@ -24295,6 +27109,25 @@
   "note": ""
  },
  {
+  "file": "shell.svg",
+  "variant": "icon",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "scallop shell with radiating ribs",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "energy",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "sherlock-icon.svg",
   "mark_type": "mascot",
   "symbol_type": null,
@@ -24408,6 +27241,21 @@
    "modern",
    "friendly"
   ],
+  "industry": "ecommerce-retail",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "shopify-lockup.svg",
+  "brand": "shopify",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "shopping bag with an S",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
   "industry": "ecommerce-retail",
   "exemplary": false,
   "note": ""
@@ -25661,6 +28509,43 @@
   "note": ""
  },
  {
+  "file": "starbucks-coffee-legacy.svg",
+  "brand": "starbucks",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Starbucks badge",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "starbucks.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Starbucks badge",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": true,
+  "note": "The cropped siren is symmetrically centered in a circle."
+ },
+ {
   "file": "statuspage.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -25990,6 +28875,21 @@
   "note": ""
  },
  {
+  "file": "strava.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Strava single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "sports",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "strider.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -26218,6 +29118,22 @@
   "note": ""
  },
  {
+  "file": "subway.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Subway lettering",
+  "geometry": [],
+  "techniques": [
+   "arrow"
+  ],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "restaurants-food-delivery",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "sugarss.svg",
   "mark_type": "mascot",
   "symbol_type": null,
@@ -26359,6 +29275,34 @@
    "bold"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "suzuki-icon.svg",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "angular folded S",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "suzuki.svg",
+  "mark_type": "combination",
+  "symbol_type": "letterform",
+  "subject": "angular folded S",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -26675,6 +29619,24 @@
   "note": ""
  },
  {
+  "file": "talos.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "vertical centerline flanked by mirrored curves",
+  "geometry": [],
+  "techniques": [
+   "modular-repetition",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "security-identity",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "tapcart-icon.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -26821,6 +29783,21 @@
    "modern"
   ],
   "industry": "framework-library",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "tcl.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Tcl initials or abbreviation",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "manufacturing",
   "exemplary": false,
   "note": ""
  },
@@ -27057,6 +30034,53 @@
   "note": ""
  },
  {
+  "file": "tesla-motors.svg",
+  "brand": "tesla",
+  "mark_type": "combination",
+  "symbol_type": "letterform",
+  "subject": "Tesla symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "tesla-pure.svg",
+  "variant": "icon",
+  "brand": "tesla",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "Tesla single-letter symbol",
+  "geometry": [],
+  "techniques": [
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "tesla.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Tesla lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "testing-library.svg",
   "mark_type": "mascot",
   "symbol_type": null,
@@ -27097,6 +30121,35 @@
    "modern"
   ],
   "industry": "testing-monitoring",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "the-north-face.svg",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "The North Face symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "the-simpsons.svg",
+  "variant": "icon",
+  "mark_type": "mascot",
+  "symbol_type": null,
+  "subject": "illustrated family seated on a sofa",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
   "exemplary": false,
   "note": ""
  },
@@ -27169,6 +30222,20 @@
   "note": ""
  },
  {
+  "file": "tiffany-and-co.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Tiffany And Co lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "tiktok-icon.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -27207,6 +30274,38 @@
    "energetic",
    "bold"
   ],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "tinder-icon.svg",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "single flame silhouette",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": "lowercase",
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "tinder.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "single flame silhouette",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": "lowercase",
+  "mood": [],
   "industry": "social-communication",
   "exemplary": false,
   "note": ""
@@ -27376,6 +30475,57 @@
    "vibrant"
   ],
   "industry": "security-identity",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "toyota-horizontal.svg",
+  "brand": "toyota",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Toyota symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "toyota-stacked.svg",
+  "brand": "toyota",
+  "mark_type": "combination",
+  "symbol_type": "abstract",
+  "subject": "Toyota symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "toyota.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "three intersecting ovals",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "geometric-construction",
+   "line-monoline",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
   "exemplary": false,
   "note": ""
  },
@@ -27553,6 +30703,23 @@
   "note": "Product's own board UI reduced to two bars; instantly explanatory."
  },
  {
+  "file": "tripadvisor.svg",
+  "variant": "icon",
+  "mark_type": "mascot",
+  "symbol_type": null,
+  "subject": "owl face with binocular-like eyes",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "travel-transport",
+  "exemplary": true,
+  "note": "The owl combines an animal face with the outline of binoculars."
+ },
+ {
   "file": "truffle-icon.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -27589,6 +30756,20 @@
    "technical"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "trustpilot.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Trustpilot symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "ecommerce-retail",
   "exemplary": false,
   "note": ""
  },
@@ -27863,6 +31044,22 @@
   "note": "Speech bubble with two eyes: chat and character in one shape."
  },
  {
+  "file": "twitter-icon.svg",
+  "mark_type": "pictorial",
+  "symbol_type": null,
+  "subject": "blue bird in flight",
+  "geometry": [
+   "organic"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "twitter.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -28004,6 +31201,20 @@
    "plain"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "uber-eats.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Uber Eats lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": null,
+  "mood": [],
+  "industry": "restaurants-food-delivery",
   "exemplary": false,
   "note": ""
  },
@@ -28247,6 +31458,20 @@
   "note": ""
  },
  {
+  "file": "united-states-space-force.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "United States Space Force badge",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "government-public",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "unitjs.svg",
   "mark_type": "pictorial",
   "symbol_type": null,
@@ -28362,6 +31587,22 @@
   "note": ""
  },
  {
+  "file": "unreal-engine.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Unreal Engine badge",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "gaming",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "unrealengine-icon.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -28420,6 +31661,24 @@
    "upward"
   ],
   "industry": "education",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "ups.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Ups badge",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "travel-transport",
   "exemplary": false,
   "note": ""
  },
@@ -28693,6 +31952,20 @@
   "note": ""
  },
  {
+  "file": "vans.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Vans lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "display-custom",
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "vault-icon.svg",
   "mark_type": "abstract",
   "symbol_type": null,
@@ -28781,6 +32054,26 @@
   "note": "A single equilateral triangle; reduction to the absolute minimum."
  },
  {
+  "file": "vercel-symbol.svg",
+  "variant": "icon",
+  "brand": "vercel",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "solid upright triangle",
+  "geometry": [
+   "triangle"
+  ],
+  "techniques": [
+   "geometric-construction"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hosting-cdn",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "vercel.svg",
   "mark_type": "combination",
   "symbol_type": "abstract",
@@ -28861,6 +32154,40 @@
    "connected"
   ],
   "industry": "cloud-infrastructure",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "versace-medusa.svg",
+  "variant": "icon",
+  "brand": "versace",
+  "mark_type": "mascot",
+  "symbol_type": null,
+  "subject": "Medusa head inside a Greek-key ring",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "versace.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Versace lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "grotesque-sans",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -29117,6 +32444,35 @@
   "note": ""
  },
  {
+  "file": "vodafone.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "speech mark cut from an oval",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "telecommunications",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "vogue.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Vogue lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "void.svg",
   "mark_type": "emblem",
   "symbol_type": null,
@@ -29136,6 +32492,27 @@
   "industry": "os-platform",
   "exemplary": false,
   "note": ""
+ },
+ {
+  "file": "volkswagen.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Volkswagen initials or abbreviation",
+  "geometry": [
+   "circle"
+  ],
+  "techniques": [
+   "negative-space",
+   "ligature",
+   "mirror-symmetry"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "automotive",
+  "exemplary": true,
+  "note": "The V and W share the circle and a common vertical axis."
  },
  {
   "file": "vue.svg",
@@ -29364,6 +32741,24 @@
    "precise"
   ],
   "industry": "developer-tools",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "warner-bros.svg",
+  "mark_type": "emblem",
+  "symbol_type": null,
+  "subject": "Warner Bros badge",
+  "geometry": [
+   "shield"
+  ],
+  "techniques": [
+   "containment"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
   "exemplary": false,
   "note": ""
  },
@@ -30088,6 +33483,21 @@
   "note": "Single-weight wire-like strokes literally embody the name."
  },
  {
+  "file": "wix-lockup.svg",
+  "brand": "wix",
+  "mark_type": "combination",
+  "symbol_type": "letterform",
+  "subject": "Wix symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "hosting-cdn",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "wix.svg",
   "mark_type": "wordmark",
   "symbol_type": null,
@@ -30124,6 +33534,23 @@
   "industry": "developer-tools",
   "exemplary": false,
   "note": "Detailed illustration; does not reduce to a small mark."
+ },
+ {
+  "file": "wonder-woman.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Wonder Woman initials or abbreviation",
+  "geometry": [],
+  "techniques": [
+   "ligature"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
  },
  {
   "file": "woocommerce-icon.svg",
@@ -30321,6 +33748,21 @@
   "note": ""
  },
  {
+  "file": "x.svg",
+  "variant": "icon",
+  "mark_type": "letterform",
+  "symbol_type": null,
+  "subject": "X single-letter symbol",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "social-communication",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "xamarin.svg",
   "mark_type": "letterform",
   "symbol_type": null,
@@ -30429,6 +33871,21 @@
   "note": ""
  },
  {
+  "file": "xrp.svg",
+  "variant": "icon",
+  "mark_type": "abstract",
+  "symbol_type": null,
+  "subject": "paired curves forming an X",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "payments-fintech",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "xstate.svg",
   "mark_type": "wordmark",
   "symbol_type": null,
@@ -30524,6 +33981,20 @@
    "loud"
   ],
   "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "yamaha.svg",
+  "mark_type": "combination",
+  "symbol_type": "pictorial",
+  "subject": "Yamaha symbol with wordmark",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "manufacturing",
   "exemplary": false,
   "note": ""
  },
@@ -30721,6 +34192,21 @@
   "note": "Universal play symbol in a TV-shaped container; radical simplicity."
  },
  {
+  "file": "youtube-legacy.svg",
+  "brand": "youtube",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Youtube lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
   "file": "youtube.svg",
   "mark_type": "combination",
   "symbol_type": "pictorial",
@@ -30739,6 +34225,23 @@
    "familiar"
   ],
   "industry": "media-entertainment",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "yves-saint-laurent.svg",
+  "variant": "icon",
+  "mark_type": "lettermark",
+  "symbol_type": null,
+  "subject": "Yves Saint Laurent initials or abbreviation",
+  "geometry": [],
+  "techniques": [
+   "ligature"
+  ],
+  "type_style": null,
+  "case": null,
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },
@@ -30781,6 +34284,20 @@
    "energetic"
   ],
   "industry": "productivity-collaboration",
+  "exemplary": false,
+  "note": ""
+ },
+ {
+  "file": "zara.svg",
+  "mark_type": "wordmark",
+  "symbol_type": null,
+  "subject": "Zara lettering",
+  "geometry": [],
+  "techniques": [],
+  "type_style": "serif",
+  "case": "uppercase",
+  "mood": [],
+  "industry": "fashion-apparel",
   "exemplary": false,
   "note": ""
  },

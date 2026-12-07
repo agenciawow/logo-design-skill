@@ -50,7 +50,7 @@ perfect one. Read during development and refinement (phases 4–5), and when cri
 1. **Stability** — the mark should not feel accidentally tilted. There should be a sense of gravity; where the
    concept allows, a heavier or wider base feels grounded.
 2. **Proportion** — aim for an overall footprint closer to a square than a long rectangle. Very tall or very wide
-   symbols are awkward to use and to lock up with type. (Library data: ~76 % of standalone icons are between
+   symbols are awkward to use and to lock up with type. (Library data: 75 % of standalone icons are between
    0.8 : 1 and 1.25 : 1.)
 3. **Composition** — distribute elements and gaps evenly. Clusters in one area and emptiness in another create
    dissonance (unless tension is the intent).
